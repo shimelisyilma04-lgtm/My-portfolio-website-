@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm [Your Name]</h1>
+    <p>Aspiring Web Designer & Developer</p>
+  </header>
+
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I am passionate about design and coding. I create modern, responsive, and user-friendly websites. 
+      Currently, I am learning and building my portfolio to showcase my work for clients worldwide.
+    </p>
+  </section>
+
+  <section class="projects">
+    <h2>My Projects</h2>
+    <div class="project-card">
+      <h3>Project 1</h3>
+      <p>A simple website using HTML and CSS.</p>
+    </div>
+    <div class="project-card">
+      <h3>Project 2</h3>
+      <p>Responsive web design with mobile-friendly layout.</p>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto: shimelisyilma04@gmail.com">shimelisyilma04@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 [aster taddese] - Portfolio</p>
+  </footer>
+</body>
+</html>
